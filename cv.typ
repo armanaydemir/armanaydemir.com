@@ -2,7 +2,7 @@
 #let long = sys.inputs.at("long", default: "0") == "1"
 
 #set document(title: "Arman Aydemir, CV", author: "Arman Aydemir")
-#set page(paper: "us-letter", margin: if long { (x: 0.9in, y: 0.85in) } else { (x: 0.75in, y: 0.55in) }, footer: [])
+#set page(paper: "us-letter", margin: if long { (x: 0.9in, y: 0.85in) } else { (x: 0.75in, y: 0.45in) }, footer: [])
 #set text(font: "Libertinus Serif", size: if long { 10.5pt } else { 10pt }, hyphenate: false)
 #set par(justify: false, leading: 0.58em, spacing: 0.58em)
 #set list(indent: 0.4em, body-indent: 0.55em, spacing: 0.5em, marker: [•])
@@ -69,6 +69,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 #section("Experience")
 #entry("Lead AI Engineer", "MIX", "2026 – Present")[
   - Leading AI engineering for an experimental location-based AR and spatial audio narrative platform
+  - Built a worldwide place graph in PostGIS: 12.5M places from Wikidata, OpenStreetMap and Wikipedia
   - Built a pipeline that compiles structured narratives from 100s of hours of video, audio and text
   - Designed an AI agent supervision system that continuously improves the quality of ingested content
 ]
@@ -128,7 +129,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 #if long [
   *Languages:* TypeScript, JavaScript, Python, Swift, Java, SQL \
   *Frontend:* React, Next.js, SwiftUI \
-  *Backend:* Node.js, FastAPI, Flask, Firebase, Express, Pydantic, Zod \
+  *Backend:* Node.js, FastAPI, Flask, Firebase, Express, Pydantic, Zod, PostgreSQL/PostGIS \
   *Cloud & DevOps:* AWS, Google Cloud, Docker, Kubernetes, Terraform, CI/CD, Jenkins \
   *AI/ML:* LLMs, RAG, evaluation, NLP, TensorFlow, vector databases (Milvus), Langfuse \
   *Spoken languages:* English, Turkish
