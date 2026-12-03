@@ -227,6 +227,21 @@
     :root:is([data-layout="4"], [data-layout="8"]) .row .org { text-align: left; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* Headshot */
+  .face { display: block; aspect-ratio: 1; object-fit: cover; background: var(--hair); border-radius: 18%; }
+  /* Smooth (squircle) corners where the browser supports them, plain rounded corners elsewhere */
+  @supports (corner-shape: squircle) { .face { border-radius: 32%; corner-shape: squircle; } }
+
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2.5rem; align-content: end; }
+  .hero > .wordmark, .hero > .trajectory { grid-column: 1 / -1; }
+  .hero > .face { grid-column: 2; grid-row: 3; width: 9.5rem; height: 9.5rem; align-self: start; margin-top: 0.35rem; }
+  .hero > .statement { grid-column: 1; grid-row: 3; }
+  @media (max-width: 44rem) {
+    .hero { grid-template-columns: 1fr; }
+    .hero > .face { grid-column: 1; grid-row: 3; width: 6rem; height: 6rem; margin: 0 0 1.25rem; }
+    .hero > .statement { grid-row: 4; }
+  }
 </style>
 </head>
 <body>
@@ -244,6 +259,7 @@
   <section class="hero" id="top">
     <h1 class="wordmark">Arman Aydemir</h1>
     <div class="trajectory" aria-hidden="true"></div>
+<img class="face" src="headshot.jpg" width="420" height="420" alt="Arman Aydemir" decoding="async">
 <p class="statement">Full-stack engineer and published AI researcher. I lead AI engineering at MIX, and before that founded OpenProBono, an open-source legal research platform. I'm interested in LLMs, evaluation, open-source and community-built tools, and how new AI capabilities can drive social change and open new possibilities.</p>
 
 
