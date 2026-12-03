@@ -30,6 +30,42 @@
 #section("Profile")
 Full-stack engineer and published AI researcher. I lead AI engineering at MIX, and before that founded OpenProBono, an open-source legal research platform acquired by Courtroom5. I'm interested in LLMs, evaluation, and open-source and community-built tools.
 
+#section("Education")
+#block(breakable: false, above: gap, below: gap)[
+  #grid(columns: (1fr, auto), column-gutter: 1em, [*Purdue University* | PhD Student, Computer Science], [Aug 2021 – May 2022])
+  One year in the PhD program researching NLP for legal text. Teaching Assistant for Machine Learning.
+]
+#block(breakable: false, above: gap, below: gap)[
+  #grid(columns: (1fr, auto), column-gutter: 1em, [*University of Colorado Boulder* | B.S. Computer Science, Minor in Philosophy], [May 2021])
+  Graduate coursework in Neural Networks, Data Mining and Natural Language Processing.#if long [ Senior thesis on Predictive Scrolling, advised by Michael Mozer.]
+]
+
+#section("Publications & Talks")
+#if long [
+  #block(breakable: false, above: gap, below: gap)[
+    Aparna Komarla, *Arman Aydemir*, Nicholas Colvin. #link("https://facctconference.org/2025/acceptedtutorials.html")[_Building Transparent AI Systems for Justice: From Criminal Reform to Legal Access._] Tutorial at the ACM Conference on Fairness, Accountability, and Transparency (FAccT), Athens, Greece, 2025.
+  ]
+  #block(breakable: false, above: gap, below: gap)[
+    *Arman Aydemir*, Pedro de Castro Souza, Andrew Gelfman. _Using BERT and TF-IDF to Predict Entailment in Law-Based Queries._ COLIEE 2020. In _New Frontiers in Artificial Intelligence_, Lecture Notes in Computer Science, Springer, 2021, pp. 286–293. #link("https://doi.org/10.1007/978-3-030-79942-7_19")[doi.org/10.1007/978-3-030-79942-7_19]
+  ]
+] else [
+  #block(breakable: false, above: gap, below: gap)[
+    *Building Transparent AI Systems for Justice: From Criminal Reform to Legal Access* \
+    Tutorial at ACM FAccT 2025, Athens, with Aparna Komarla and Nicholas Colvin
+  ]
+  #block(breakable: false, above: gap, below: gap)[
+    *Using BERT and TF-IDF to Predict Entailment in Law-Based Queries* \
+    COLIEE 2020, with Pedro de Castro Souza and Andrew Gelfman. #link("https://doi.org/10.1007/978-3-030-79942-7_19")[doi.org/10.1007/978-3-030-79942-7_19]
+  ]
+]
+
+#if long [
+  #section("Teaching")
+  - *University of Sheffield.* Co-ran a semester program teaching law students about AI, through OpenProBono
+  - *Purdue University.* Teaching Assistant, Machine Learning, 2021 – 2022
+  - *University of Colorado Boulder.* Course Assistant, CSCI 3104 Algorithms
+]
+
 #section("Experience")
 #entry("Lead AI Engineer", "MIX", "2026 – Present")[
   - Leading AI engineering for an experimental location-based AR and spatial audio narrative platform
@@ -86,42 +122,6 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
     - Published NLP research on BERT and TF-IDF for legal entailment at COLIEE 2020
     - Led experiment design, iOS app, backend and models for the #link("https://home.cs.colorado.edu/~mozer/index.php?dir=/Research/Projects/Predictive%20scroller/")[Predictive Scrolling] project
   ]
-]
-
-#section("Education")
-#block(breakable: false, above: gap, below: gap)[
-  #grid(columns: (1fr, auto), column-gutter: 1em, [*Purdue University* | PhD Student, Computer Science], [Aug 2021 – May 2022])
-  One year in the PhD program researching NLP for legal text. Teaching Assistant for Machine Learning.
-]
-#block(breakable: false, above: gap, below: gap)[
-  #grid(columns: (1fr, auto), column-gutter: 1em, [*University of Colorado Boulder* | B.S. Computer Science, Minor in Philosophy], [May 2021])
-  Graduate coursework in Neural Networks, Data Mining and Natural Language Processing.#if long [ Senior thesis on Predictive Scrolling, advised by Michael Mozer.]
-]
-
-#section("Publications & Talks")
-#if long [
-  #block(breakable: false, above: gap, below: gap)[
-    Aparna Komarla, *Arman Aydemir*, Nicholas Colvin. #link("https://facctconference.org/2025/acceptedtutorials.html")[_Building Transparent AI Systems for Justice: From Criminal Reform to Legal Access._] Tutorial at the ACM Conference on Fairness, Accountability, and Transparency (FAccT), Athens, Greece, 2025.
-  ]
-  #block(breakable: false, above: gap, below: gap)[
-    *Arman Aydemir*, Pedro de Castro Souza, Andrew Gelfman. _Using BERT and TF-IDF to Predict Entailment in Law-Based Queries._ COLIEE 2020. In _New Frontiers in Artificial Intelligence_, Lecture Notes in Computer Science, Springer, 2021, pp. 286–293. #link("https://doi.org/10.1007/978-3-030-79942-7_19")[doi.org/10.1007/978-3-030-79942-7_19]
-  ]
-] else [
-  #block(breakable: false, above: gap, below: gap)[
-    *Building Transparent AI Systems for Justice: From Criminal Reform to Legal Access* \
-    Tutorial at ACM FAccT 2025, Athens, with Aparna Komarla and Nicholas Colvin
-  ]
-  #block(breakable: false, above: gap, below: gap)[
-    *Using BERT and TF-IDF to Predict Entailment in Law-Based Queries* \
-    COLIEE 2020, with Pedro de Castro Souza and Andrew Gelfman. #link("https://doi.org/10.1007/978-3-030-79942-7_19")[doi.org/10.1007/978-3-030-79942-7_19]
-  ]
-]
-
-#if long [
-  #section("Teaching")
-  - *University of Sheffield.* Co-ran a semester program teaching law students about AI, through OpenProBono
-  - *Purdue University.* Teaching Assistant, Machine Learning, 2021 – 2022
-  - *University of Colorado Boulder.* Course Assistant, CSCI 3104 Algorithms
 ]
 
 #section("Skills")
