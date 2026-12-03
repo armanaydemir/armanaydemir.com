@@ -62,7 +62,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 #if long [
   #section("Teaching")
   - *University of Sheffield.* Co-ran a semester program teaching law students about AI, through OpenProBono
-  - *Purdue University.* Teaching Assistant, Machine Learning, 2021 – 2022
+  - *Purdue University.* Teaching Assistant, Machine Learning
   - *University of Colorado Boulder.* Course Assistant, CSCI 3104 Algorithms
 ]
 

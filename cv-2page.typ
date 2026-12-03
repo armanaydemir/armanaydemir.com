@@ -55,7 +55,7 @@ AI engineer and NLP researcher interested in LLM evaluation and in open-source a
 #block(above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, row-gutter: 0.62em,
     [*University of Sheffield*, Co-ran a semester program on AI for law students], [],
-    [*Purdue University*, Teaching Assistant, Machine Learning], [2021 – 2022],
+    [*Purdue University*, Teaching Assistant, Machine Learning], [],
     [*University of Colorado Boulder*, Course Assistant, CSCI 3104 Algorithms], [],
   )
 ]
