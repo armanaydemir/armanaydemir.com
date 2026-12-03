@@ -24,7 +24,7 @@
 ]
 
 #section("Profile")
-Full-stack engineer and published AI researcher. I lead AI engineering at MIX, and before that founded OpenProBono, an open-source legal research platform acquired by Courtroom5. I'm interested in LLMs, evaluation, and open-source and community-built tools.
+Full-stack engineer and published AI researcher. I lead AI engineering at MIX, and before that founded OpenProBono, an open-source legal research platform acquired by Courtroom5. I'm interested in LLMs, evaluation, and open-source & community-based tools.
 
 #section("Education")
 #block(breakable: false, above: gap, below: gap)[
