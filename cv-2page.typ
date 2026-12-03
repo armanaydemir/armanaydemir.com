@@ -64,7 +64,7 @@ AI engineer and NLP researcher interested in LLM evaluation and in open-source a
 #section("Industry Experience")
 #entry("Lead AI Engineer", "MIX", "2026 – Present")[
   - Direct AI engineering for an experimental narrative platform built on location-based AR and spatial audio
-  - Built a worldwide place graph in PostGIS: 12.5M places and 115M+ entities from Wikidata, OpenStreetMap and Wikipedia, served through an API that assembles source material for location-based stories
+  - Built a worldwide knowledge graph of places in PostGIS: 12.5M places and 115M+ entities from Wikidata, OpenStreetMap and Wikipedia, served through an API that assembles source material for location-based stories
   - Built a pipeline that compiles structured narratives from hundreds of hours of video, audio and text
   - Designed an AI agent supervision system that continuously improves the quality of ingested content
 ]

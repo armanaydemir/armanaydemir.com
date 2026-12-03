@@ -69,7 +69,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 #section("Experience")
 #entry("Lead AI Engineer", "MIX", "2026 – Present")[
   - Leading AI engineering for an experimental location-based AR and spatial audio narrative platform
-  - Built a worldwide place graph in PostGIS: 12.5M places from Wikidata, OpenStreetMap and Wikipedia
+  - Built a worldwide knowledge graph of places in PostGIS: 12.5M places from Wikidata, OpenStreetMap and Wikipedia
   - Built a pipeline that compiles structured narratives from 100s of hours of video, audio and text
   - Designed an AI agent supervision system that continuously improves the quality of ingested content
 ]
