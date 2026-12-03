@@ -24,23 +24,18 @@
 ]
 
 #section("Profile")
-AI engineer and NLP researcher interested in LLM evaluation and in open-source and community-built tools. Founded OpenProBono, an open-source legal research platform acquired by Courtroom5, and built its tools for measuring the accuracy and safety of AI outputs. Currently Lead AI Engineer at MIX.
+Full-stack engineer and published AI researcher. I lead AI engineering at MIX, and before that founded OpenProBono, an open-source legal research platform acquired by Courtroom5. I'm interested in LLMs, evaluation, and open-source and community-built tools.
 
 #section("Education")
 #block(breakable: false, above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, [*Purdue University*, PhD program in Computer Science], [2021 – 2022])
-  One year in the program, researching NLP for legal text.
+  One year in the program, researching NLP for legal text, advised by Dan Goldwasser.
 ]
 #block(breakable: false, above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, [*University of Colorado Boulder*, BS in Computer Science, Minor in Philosophy], [2021])
-  Senior thesis: Predictive Scrolling, advised by Michael Mozer. Graduate coursework in Neural Networks, Data~Mining and Natural Language Processing.
-]
-
-#section("Research Experience")
-#entry("NLP Researcher, Mozer Lab", "University of Colorado Boulder", "2018 – 2021")[
-  - Researched legal entailment with BERT and TF-IDF; first-author paper at COLIEE 2020
-  - Led the #link("https://home.cs.colorado.edu/~mozer/index.php?dir=/Research/Projects/Predictive%20scroller/")[Predictive Scrolling] project (senior thesis): experiment design, data collection and the first versions of the auto-scrolling model
-  - Wrote the iOS app and the Node.js and MongoDB backend used to run the study
+  Graduate coursework in Neural Networks, Data~Mining and Natural Language Processing.
+  - NLP researcher in the Mozer Lab, 2018 – 2021: legal entailment with BERT and TF-IDF
+  - Senior thesis, advised by Michael Mozer: led the #link("https://home.cs.colorado.edu/~mozer/index.php?dir=/Research/Projects/Predictive%20scroller/")[Predictive Scrolling] project, covering experiment design, data collection and the first versions of the auto-scrolling model
 ]
 
 #section("Publications and Tutorials")
@@ -54,9 +49,9 @@ AI engineer and NLP researcher interested in LLM evaluation and in open-source a
 #section("Teaching")
 #block(above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, row-gutter: 0.62em,
-    [*University of Sheffield*, Co-ran a semester program on AI for law students], [],
-    [*Purdue University*, Teaching Assistant, Machine Learning], [],
-    [*University of Colorado Boulder*, Course Assistant, CSCI 3104 Algorithms], [],
+    [*University of Sheffield*, Co-ran Sheffield Digital Justice, a semester program on AI for law students], [2025],
+    [*Purdue University*, Teaching Assistant, Machine Learning], [2021],
+    [*University of Colorado Boulder*, Course Assistant, CSCI 3104 Algorithms], [2020],
   )
 ]
 

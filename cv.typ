@@ -33,7 +33,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 #section("Education")
 #block(breakable: false, above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, [*Purdue University* | PhD Student, Computer Science], [Aug 2021 – May 2022])
-  One year in the PhD program researching NLP for legal text. Teaching Assistant for Machine Learning.
+  One year researching NLP for legal text, advised by Dan Goldwasser. Teaching Assistant for Machine Learning.
 ]
 #block(breakable: false, above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, [*University of Colorado Boulder* | B.S. Computer Science, Minor in Philosophy], [May 2021])
@@ -96,7 +96,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
     - Shipped an open-source RAG platform for legal research, used by organizations worldwide (web app and REST API)
     - Built evaluation tools to measure the accuracy and safety of AI outputs
     - Partnered with lawyers, universities and legal aid organizations to identify high-impact use cases
-    - Completed the UC Hastings Justice Technology Accelerator; presented a tutorial at ACM FAccT 2025
+    - Completed the UC Hastings Justice Technology Accelerator
   ]
 ]
 #entry("Software Engineer, Algorithms & Optimization", "Flock Freight", "2022 – 2023")[
