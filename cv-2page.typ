@@ -29,7 +29,7 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 #section("Education")
 #block(breakable: false, above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, [*Purdue University*, PhD program in Computer Science], [2021 – 2022])
-  One year in the program, researching NLP for legal text, advised by Dan Goldwasser.
+  Researched NLP for legal text, advised by Dan Goldwasser.
 ]
 #block(breakable: false, above: gap, below: gap)[
   #grid(columns: (1fr, auto), column-gutter: 1em, [*University of Colorado Boulder*, BS in Computer Science, Minor in Philosophy], [2021])
