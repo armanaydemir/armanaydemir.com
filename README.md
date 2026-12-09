@@ -11,3 +11,18 @@ typst compile cv.typ cv-1page.pdf
 typst compile cv-2page.typ cv-2page.pdf
 cp cv-2page.pdf cv.pdf
 ```
+
+## Deploying (two repos)
+
+The site is live at two addresses, and each is served from its own repo:
+
+- `arman.level-22.com` is served from this repo (`armanaydemir/portfolio`).
+- `armanaydemir.com` is served from `armanaydemir/armanaydemir.com`, a copy of this repo. Locally it's in `../armanaydemir.com`. `armanaydemir.org` redirects to it from Namecheap.
+
+**Every change has to be pushed to both.** After pushing here, run:
+
+```sh
+cd ../armanaydemir.com && git pull --no-edit https://github.com/armanaydemir/portfolio.git main && git push
+```
+
+Keep each repo's `CNAME` file pointing at its own domain. Don't copy one repo's `CNAME` into the other.
