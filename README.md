@@ -22,7 +22,7 @@ The site is live at two addresses, and each is served from its own repo:
 **Every change has to be pushed to both.** After pushing here, run:
 
 ```sh
-cd ../armanaydemir.com && git pull --no-edit https://github.com/armanaydemir/portfolio.git main && git push
+cd ../armanaydemir.com && git pull --no-rebase --no-edit https://github.com/armanaydemir/portfolio.git main && git push
 ```
 
 Keep each repo's `CNAME` file pointing at its own domain. Don't copy one repo's `CNAME` into the other.
