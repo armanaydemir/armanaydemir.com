@@ -131,11 +131,11 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
   *Frontend:* React, Next.js, SwiftUI \
   *Backend:* Node.js, FastAPI, Flask, Firebase, Express, Pydantic, Zod, PostgreSQL/PostGIS \
   *Cloud & DevOps:* AWS, Google Cloud, Docker, Kubernetes, Terraform, CI/CD, Jenkins \
-  *AI/ML:* LLMs, RAG, evaluation, NLP, TensorFlow, vector databases (Milvus), Langfuse \
+  *AI/ML:* LLMs, RAG, evaluation, NLP, PyTorch, vector databases (Milvus), Langfuse \
   *Spoken languages:* English, Turkish
 ] else [
   *Languages:* TypeScript, JavaScript, Python, Swift, Java, SQL \
   *Engineering:* React, Next.js, SwiftUI, Node.js, FastAPI, Flask, Firebase, AWS, Google Cloud, Docker, Kubernetes, Terraform \
-  *AI/ML:* LLMs, RAG, evaluation, NLP, TensorFlow, vector databases (Milvus), Langfuse \
+  *AI/ML:* LLMs, RAG, evaluation, NLP, PyTorch, vector databases (Milvus), Langfuse \
   *Spoken languages:* English, Turkish
 ]
