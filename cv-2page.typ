@@ -85,6 +85,6 @@ Full-stack engineer and published AI researcher. I lead AI engineering at MIX, a
 
 #section("Skills")
 *Programming:* Python, TypeScript, JavaScript, Swift, Java, SQL \
-*AI/ML:* LLM evaluation, RAG, NLP, PyTorch, Milvus, Langfuse \
+*AI/ML:* LLM evaluation, RAG, NLP, PyTorch, DSPy, Milvus, Langfuse \
 *Engineering:* React, Next.js, SwiftUI, Node.js, FastAPI, Flask, PostgreSQL/PostGIS, AWS, Google Cloud, Docker, Kubernetes \
 *Languages:* English, Turkish
